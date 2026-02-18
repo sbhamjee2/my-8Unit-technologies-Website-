@@ -18,11 +18,11 @@ export const Footer = () => {
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <img 
-                src="https://customer-assets.emergentagent.com/job_c31d4049-7b42-4a9b-a456-a29692f69ac1/artifacts/mk3jkg6p_Untitled%20design%20%282%29.png" 
-                alt="8unit Technologies Logo" 
-                className="h-20 w-20 object-contain"
-              />
+              <img
+                src="https://customer-assets.emergentagent.com/job_c31d4049-7b42-4a9b-a456-a29692f69ac1/artifacts/mk3jkg6p_Untitled%20design%20%282%29.png"
+                alt="8unit Technologies Logo"
+                className="h-20 w-20 object-contain" />
+
               <h3 className="text-2xl font-bold text-white">8Unit Technologies</h3>
             </div>
             <p className="text-gray-400 leading-relaxed mb-4">
@@ -37,32 +37,32 @@ export const Footer = () => {
               <li>
                 <button
                   onClick={() => scrollToSection('home')}
-                  className="text-gray-400 hover:text-[#2563EB] transition-colors"
-                >
+                  className="text-gray-400 hover:text-[#2563EB] transition-colors">
+
                   Home
                 </button>
               </li>
               <li>
                 <button
                   onClick={() => scrollToSection('about')}
-                  className="text-gray-400 hover:text-[#2563EB] transition-colors"
-                >
+                  className="text-gray-400 hover:text-[#2563EB] transition-colors">
+
                   About
                 </button>
               </li>
               <li>
                 <button
                   onClick={() => scrollToSection('services')}
-                  className="text-gray-400 hover:text-[#2563EB] transition-colors"
-                >
+                  className="text-gray-400 hover:text-[#2563EB] transition-colors">
+
                   Services
                 </button>
               </li>
               <li>
                 <button
                   onClick={() => scrollToSection('contact')}
-                  className="text-gray-400 hover:text-[#2563EB] transition-colors"
-                >
+                  className="text-gray-400 hover:text-[#2563EB] transition-colors">
+
                   Contact
                 </button>
               </li>
@@ -81,8 +81,8 @@ export const Footer = () => {
                 <Mail className="w-5 h-5 text-[#2563EB] flex-shrink-0 mt-0.5" />
                 <a
                   href="mailto:8unitechnology@gmail.com"
-                  className="text-gray-400 hover:text-[#2563EB] transition-colors"
-                >
+                  className="text-gray-400 hover:text-[#2563EB] transition-colors">
+
                   8unitechnology@gmail.com
                 </a>
               </li>
@@ -93,8 +93,8 @@ export const Footer = () => {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-gray-800">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-gray-400 text-sm">
-              © {currentYear} 8unit Technologies. All rights reserved.
+            <p className="text-gray-400 text-sm">© 
+              {currentYear} 8Unit Technologies. All rights reserved.
             </p>
             <p className="text-gray-400 text-sm">
               Built with innovation and excellence
@@ -102,6 +102,6 @@ export const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>
-  );
+    </footer>);
+
 };
