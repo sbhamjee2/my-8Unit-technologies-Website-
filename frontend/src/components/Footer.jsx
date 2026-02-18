@@ -21,7 +21,7 @@ export const Footer = () => {
               <img 
                 src="https://customer-assets.emergentagent.com/job_c31d4049-7b42-4a9b-a456-a29692f69ac1/artifacts/mk3jkg6p_Untitled%20design%20%282%29.png" 
                 alt="8unit Technologies Logo" 
-                className="h-12 w-auto"
+                className="h-16 w-16 object-contain"
               />
               <h3 className="text-2xl font-bold text-white">8unit Technologies</h3>
             </div>
