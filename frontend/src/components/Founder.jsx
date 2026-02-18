@@ -24,15 +24,15 @@ export const Founder = () => {
               <h4 className="text-3xl font-bold text-gray-900 mb-2">
                 Suhail Bhamjee
               </h4>
-              <p className="text-lg text-[#2563EB] font-medium">
-                Founder & Lead Developer – 8unit Technologies
+              <p className="text-lg text-[#2563EB] font-medium">Founder & Lead Developer – 8Unit Technologies
+
               </p>
             </div>
 
             {/* Bio */}
             <div className="space-y-4 text-gray-700 text-lg leading-relaxed mb-8">
-              <p>
-                8unit Technologies was built with a vision to create impactful digital solutions that solve real business challenges.
+              <p>8Unit Technologies was built with a vision to create impactful digital solutions that solve real business challenges.
+
               </p>
               <p>
                 As Founder and Lead Developer, I focus on delivering high-quality, scalable systems that help businesses operate smarter and grow confidently in a digital world.
@@ -43,8 +43,8 @@ export const Founder = () => {
             <div className="flex items-center gap-3 pt-6 border-t border-gray-200">
               <a
                 href="mailto:8unitechnology@gmail.com"
-                className="inline-flex items-center gap-2 text-[#2563EB] hover:text-[#1d4ed8] font-medium transition-colors group"
-              >
+                className="inline-flex items-center gap-2 text-[#2563EB] hover:text-[#1d4ed8] font-medium transition-colors group">
+
                 <div className="w-10 h-10 bg-[#2563EB] rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
                   <Mail className="w-5 h-5 text-white" />
                 </div>
@@ -54,6 +54,6 @@ export const Founder = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
