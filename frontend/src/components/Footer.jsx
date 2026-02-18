@@ -17,7 +17,14 @@ export const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           {/* Company Info */}
           <div>
-            <h3 className="text-2xl font-bold text-white mb-4">8unit Technologies</h3>
+            <div className="flex items-center gap-3 mb-4">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_c31d4049-7b42-4a9b-a456-a29692f69ac1/artifacts/mk3jkg6p_Untitled%20design%20%282%29.png" 
+                alt="8unit Technologies Logo" 
+                className="h-12 w-auto"
+              />
+              <h3 className="text-2xl font-bold text-white">8unit Technologies</h3>
+            </div>
             <p className="text-gray-400 leading-relaxed mb-4">
               Delivering innovative digital solutions that help businesses grow and operate efficiently.
             </p>

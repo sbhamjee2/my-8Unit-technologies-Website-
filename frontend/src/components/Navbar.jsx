@@ -29,8 +29,13 @@ export const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <div className="flex-shrink-0 cursor-pointer" onClick={() => scrollToSection('home')}>
-            <h1 className="text-2xl font-bold text-[#2563EB]">8unit Technologies</h1>
+          <div className="flex-shrink-0 cursor-pointer flex items-center gap-3" onClick={() => scrollToSection('home')}>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_c31d4049-7b42-4a9b-a456-a29692f69ac1/artifacts/mk3jkg6p_Untitled%20design%20%282%29.png" 
+              alt="8unit Technologies Logo" 
+              className="h-10 w-auto"
+            />
+            <h1 className="text-2xl font-bold text-[#2563EB] hidden sm:block">8unit Technologies</h1>
           </div>
 
           {/* Desktop Navigation */}
