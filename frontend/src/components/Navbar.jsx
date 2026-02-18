@@ -27,13 +27,13 @@ export const Navbar = () => {
     isScrolled ? 'bg-white shadow-md' : 'bg-white/95 backdrop-blur-sm'}`
     }>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <div className="flex-shrink-0 cursor-pointer flex items-center gap-3" onClick={() => scrollToSection('home')}>
             <img
               src="https://customer-assets.emergentagent.com/job_c31d4049-7b42-4a9b-a456-a29692f69ac1/artifacts/mk3jkg6p_Untitled%20design%20%282%29.png"
               alt="8unit Technologies Logo"
-              className="h-16 w-16 object-contain" />
+              className="h-20 w-20 object-contain" />
 
             <h1 className="hidden sm:block !font-bold !text-2xl text-[#2563EB]">8Unit Technologies</h1>
           </div>
