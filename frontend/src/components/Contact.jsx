@@ -23,14 +23,14 @@ export const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    
+
     if (!formData.name || !formData.email || !formData.message) {
       toast.error('Please fill in all fields');
       return;
     }
 
     setIsSubmitting(true);
-    
+
     try {
       await mockContactSubmission(formData);
       toast.success('Message sent successfully! We\'ll get back to you soon.');
@@ -48,8 +48,8 @@ export const Contact = () => {
         {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-sm font-semibold text-[#2563EB] mb-3 uppercase tracking-wide">Get In Touch</h2>
-          <h3 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Contact 8unit Technologies
+          <h3 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Contact 8Unit Technologies
+
           </h3>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-2">
             Let's Build Something Great Together.
@@ -78,8 +78,8 @@ export const Contact = () => {
                   <p className="text-sm font-medium text-gray-500 mb-1">Email</p>
                   <a
                     href="mailto:8unitechnology@gmail.com"
-                    className="text-lg font-medium text-gray-900 hover:text-[#2563EB] transition-colors"
-                  >
+                    className="text-lg font-medium text-gray-900 hover:text-[#2563EB] transition-colors">
+
                     8unitechnology@gmail.com
                   </a>
                 </div>
@@ -117,8 +117,8 @@ export const Contact = () => {
                   onChange={handleChange}
                   placeholder="John Doe"
                   className="w-full"
-                  required
-                />
+                  required />
+
               </div>
 
               <div>
@@ -133,8 +133,8 @@ export const Contact = () => {
                   onChange={handleChange}
                   placeholder="john@example.com"
                   className="w-full"
-                  required
-                />
+                  required />
+
               </div>
 
               <div>
@@ -149,28 +149,28 @@ export const Contact = () => {
                   placeholder="Tell us about your project..."
                   rows={5}
                   className="w-full resize-none"
-                  required
-                />
+                  required />
+
               </div>
 
               <Button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-[#2563EB] hover:bg-[#1d4ed8] text-white py-6 text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300"
-              >
-                {isSubmitting ? (
-                  'Sending...'
-                ) : (
-                  <>
+                className="w-full bg-[#2563EB] hover:bg-[#1d4ed8] text-white py-6 text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300">
+
+                {isSubmitting ?
+                'Sending...' :
+
+                <>
                     Send Message
                     <Send className="ml-2 w-5 h-5" />
                   </>
-                )}
+                }
               </Button>
             </form>
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
