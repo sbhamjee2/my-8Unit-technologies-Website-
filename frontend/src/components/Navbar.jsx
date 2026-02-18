@@ -33,7 +33,7 @@ export const Navbar = () => {
             <img
               src="https://customer-assets.emergentagent.com/job_c31d4049-7b42-4a9b-a456-a29692f69ac1/artifacts/mk3jkg6p_Untitled%20design%20%282%29.png"
               alt="8unit Technologies Logo"
-              className="h-15 w-10" />
+              className="h-16 w-16 object-contain" />
 
             <h1 className="text-2xl font-bold text-[#2563EB] hidden sm:block">8unit Technologies</h1>
           </div>
