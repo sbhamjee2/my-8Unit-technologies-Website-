@@ -35,7 +35,7 @@ export const Navbar = () => {
               alt="8unit Technologies Logo"
               className="h-16 w-16 object-contain" />
 
-            <h1 className="text-2xl font-bold text-[#2563EB] hidden sm:block">8unit Technologies</h1>
+            <h1 className="hidden sm:block !font-bold !text-2xl text-[#2563EB]">8Unit Technologies</h1>
           </div>
 
           {/* Desktop Navigation */}
