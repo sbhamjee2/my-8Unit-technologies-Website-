@@ -35,8 +35,8 @@ export const Hero = () => {
           </h1>
 
           {/* Subtext */}
-          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-10 leading-relaxed">
-            8unit Technologies builds scalable websites, custom software, and business systems designed to help companies grow and operate efficiently.
+          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto mb-10 leading-relaxed">8Unit Technologies builds scalable websites, custom software, and business systems designed to help companies grow and operate efficiently.
+
           </p>
 
           {/* CTA Buttons */}
@@ -44,8 +44,8 @@ export const Hero = () => {
             <Button
               onClick={() => scrollToSection('contact')}
               size="lg"
-              className="bg-[#2563EB] hover:bg-[#1d4ed8] text-white px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
-            >
+              className="bg-[#2563EB] hover:bg-[#1d4ed8] text-white px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
+
               Get Started
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
@@ -53,8 +53,8 @@ export const Hero = () => {
               onClick={() => scrollToSection('contact')}
               size="lg"
               variant="outline"
-              className="border-2 border-[#2563EB] text-[#2563EB] hover:bg-[#2563EB] hover:text-white px-8 py-6 text-lg font-medium transition-all duration-300 hover:scale-105"
-            >
+              className="border-2 border-[#2563EB] text-[#2563EB] hover:bg-[#2563EB] hover:text-white px-8 py-6 text-lg font-medium transition-all duration-300 hover:scale-105">
+
               Contact Us
             </Button>
           </div>
@@ -79,6 +79,6 @@ export const Hero = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
